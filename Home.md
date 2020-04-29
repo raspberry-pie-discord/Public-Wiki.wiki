@@ -2,8 +2,16 @@
 
 The purpose of this wiki is to help new Pi users with things like basic setup, basic troubleshooting, starter projects, community supported parts, etc.
 
-Reminder: This wiki is written by the community and is no way affiliated with the Raspberry Pi Foundation. This being a community wiki everything done here is for educational purposes only and is to be done at your own risk. By using any guides on this repository you agree that you are responsible for anything you do to/with your Raspberry Pi.
-
+Raspberry Pi Models
+* [Raspberry Pi Zero](https://www.raspberrypi.org/products/raspberry-pi-zero/)
+* [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
+* [Raspberry Pi 1 Model A+ (Not Supported)](https://www.raspberrypi.org/products/raspberry-pi-1-model-a-plus/)
+* [Raspberry Pi 1 Model B+ (Not Supported)](https://www.raspberrypi.org/products/raspberry-pi-1-model-b-plus/)
+* [Raspberry Pi 2 Model B (Not Supported)](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+* [Raspberry Pi 3 Model B](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+* [Raspberry Pi 3 Model B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+* [Raspberry Pi 3 Model A+](https://www.raspberrypi.org/products/raspberry-pi-3-model-a-plus/)
+* [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 
 
 
