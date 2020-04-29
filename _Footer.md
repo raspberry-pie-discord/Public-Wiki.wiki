@@ -1,0 +1,1 @@
+Reminder: This wiki is written by the community and is no way affiliated with the Raspberry Pi Foundation. This being a community wiki everything done here is for educational purposes only and is to be done at your own risk. By using any guide on this repository you agree that you are responsible for anything you do to/with your Raspberry Pi.
