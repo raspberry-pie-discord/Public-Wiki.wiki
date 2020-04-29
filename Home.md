@@ -13,6 +13,13 @@ Raspberry Pi Models
 * [Raspberry Pi 3 Model A+](https://www.raspberrypi.org/products/raspberry-pi-3-model-a-plus/)
 * [Raspberry Pi 4 Model B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 
+Frequently Asked Questions
+* Can a Raspberry Pi run "x"
+* Can I make a NAS with a Raspberry Pi
+* Can I stream video on a Raspberry Pi
+* What Raspberry Pi should I get
+
+
 
 
 
